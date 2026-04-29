@@ -1,0 +1,6 @@
+{
+  "name": "AppGenius Engine",
+  "description": "A high-performance, JSON-driven full-stack application generator with dynamic rendering, automated CRUD APIs, and multi-tenant capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

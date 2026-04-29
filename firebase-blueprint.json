@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "inventory": {
+      "title": "Inventory Items",
+      "description": "Stock records",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "sku": { "type": "string" },
+        "quantity": { "type": "number" },
+        "status": { "type": "string" }
+      }
+    },
+    "customers": {
+      "title": "Customers",
+      "description": "User database",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "/entities/inventory/items/{itemId}": {
+      "schema": "inventory",
+      "description": "Inventory collection"
+    },
+    "/entities/customers/items/{itemId}": {
+      "schema": "customers",
+      "description": "Customer collection"
+    }
+  }
+}
